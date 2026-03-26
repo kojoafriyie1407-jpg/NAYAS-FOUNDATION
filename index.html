@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nayas Foundation | Helping Hearts, Changing Lives</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon">♥</span>
+                <span class="logo-text">Nayas Foundation</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-tab="home">Home</a></li>
+                    <li><a href="#projects" class="nav-link" data-tab="projects">Projects</a></li>
+                    <li><a href="#signup" class="nav-link" data-tab="signup">Sign Up</a></li>
+                    <li><a href="#sponsor" class="nav-link" data-tab="sponsor">Sponsor</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="tab-content active">
+            <div class="hero">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Nayas Foundation</h1>
+                    <p class="hero-tagline">Healing Hearts, Restoring Hope</p>
+                    <p class="hero-description">Dedicated to helping people with cardiovascular disorders and supporting them through their financial burdens.</p>
+                    <div class="hero-buttons">
+                        <a href="#signup" class="btn btn-primary" data-tab="signup">Get Help</a>
+                        <a href="#sponsor" class="btn btn-secondary" data-tab="sponsor">Donate Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <section class="mission">
+                <div class="container">
+                    <h2 class="section-title">Our Mission</h2>
+                    <div class="mission-grid">
+                        <div class="mission-card">
+                            <div class="mission-icon">🫀</div>
+                            <h3>Cardiovascular Care</h3>
+                            <p>Providing medical assistance and support to those battling heart conditions.</p>
+                        </div>
+                        <div class="mission-card">
+                            <div class="mission-icon">💝</div>
+                            <h3>Debt Relief</h3>
+                            <p>Helping families overcome medical debt burdens and restore financial stability.</p>
+                        </div>
+                        <div class="mission-card">
+                            <div class="mission-icon">🤝</div>
+                            <h3>Community Support</h3>
+                            <p>Building a network of care, compassion, and hope for those in need.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="1250">0</span>
+                            <span class="stat-label">Lives Impacted</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="450000">0</span>
+                            <span class="stat-label">Funds Raised ($)</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="85">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="32">0</span>
+                            <span class="stat-label">Partner Hospitals</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Our Projects</h2>
+                <p class="section-subtitle">Making a difference, one heart at a time</p>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="medical">Medical</button>
+                    <button class="filter-btn" data-filter="community">Community</button>
+                    <button class="filter-btn" data-filter="outreach">Outreach</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="medical">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=600&h=400&fit=crop" alt="Heart Surgery">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Free Heart Screenings</h3>
+                            <p>Community heart health screenings and early detection programs.</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="medical">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop" alt="Mobile Medical Camp">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <span class="gallery-category">Medical</span>
+                            <h3>Mobile Medical Camps</h3>
+                            <p>Reaching underserved areas with cardiac care services.</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="community">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop" alt="Patient Support">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Patient Support Groups</h3>
+                            <p>Emotional support and resources for patients and families.</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="outreach">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&h=400&fit=crop" alt="Awareness Campaign">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Awareness Campaigns</h3>
+                            <p>Educating communities about heart health and prevention.</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="medical">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=600&h=400&fit=crop" alt="Equipment">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Equipment Donation</h3>
+                            <p>Providing hospitals with life-saving cardiac equipment.</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="community">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&h=400&fit=crop" alt="Food Program">
+                            <div class="gallery-overlay">
+                                <button class="lightbox-btn">View</button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Recovery Nutrition Program</h3>
+                            <p>Providing heart-healthy meals to recovering patients.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIGN UP SECTION -->
+        <section id="signup" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Apply for Assistance</h2>
+                <p class="section-subtitle">Fill out the form below to request help from Nayas Foundation</p>
+
+                <div class="form-container">
+                    <form id="applicationForm" class="application-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth *</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="condition">Medical Condition Description *</label>
+                            <textarea id="condition" name="condition" rows="4" required placeholder="Describe your cardiovascular condition and current treatment..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="amount">Amount Needed ($) *</label>
+                                <input type="number" id="amount" name="amount" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hospital">Hospital/Medical Facility</label>
+                                <input type="text" id="hospital" name="hospital">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bankDetails">Bank Account Details</label>
+                            <textarea id="bankDetails" name="bankDetails" rows="3" placeholder="Bank name, Account number, Account name..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="medicalReport">Upload Medical Reports (Optional)</label>
+                            <input type="file" id="medicalReport" name="medicalReport" accept=".pdf,.jpg,.jpeg,.png">
+                            <small>Accepted formats: PDF, JPG, PNG (Max 5MB)</small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span class="btn-text">Submit Application</span>
+                            <span class="btn-loading">Submitting...</span>
+                        </button>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPONSOR SECTION -->
+        <section id="sponsor" class="tab-content">
+            <div class="container">
+                <h2 class="section-title">Sponsor a Life</h2>
+                <p class="section-subtitle">Your contribution can save a life and bring hope to those in need</p>
+
+                <div class="donation-grid">
+                    <div class="donation-card momo-card">
+                        <div class="card-icon">📱</div>
+                        <h3>Mobile Money (MoMo)</h3>
+                        <p class="momo-number">+233 595320687</p>
+                        <p class="momo-name">Nayas Foundation</p>
+                        
+                        <p class="momo-instructions">
+                            <strong>Select your network:</strong>
+                        </p>
+                        
+                        <div class="network-buttons">
+                            <a href="tel:*170#" class="btn network-btn mtn-btn">
+                                <span class="network-icon">MTN</span>
+                                <span>Dial *170#</span>
+                            </a>
+                            <a href="tel:*110#" class="btn network-btn airtel-btn">
+                                <span class="network-icon">AT</span>
+                                <span>Dial *110#</span>
+                            </a>
+                            <a href="tel:*110#" class="btn network-btn vodafone-btn">
+                                <span class="network-icon">telecel</span>
+                                <span>Dial *110#</span>
+                            </a>
+                        </div>
+                        
+                        <p class="momo-steps">
+                            <strong>Steps:</strong> Dial USSD → Send Money → Enter +233 595320687 → Enter Amount → Confirm
+                        </p>
+                        
+                        <button class="btn btn-secondary copy-btn" data-copy="+233595320687" style="margin-top: 16px;">Copy Number</button>
+                    </div>
+
+                    <div class="donation-card bank-card">
+                        <div class="card-icon">🏦</div>
+                        <h3>Bank Transfer</h3>
+                        <div class="bank-details">
+                            <p><strong>Bank:</strong> Ghana Commercial Bank (GCB)</p>
+                            <p><strong>Account Name:</strong> Nayas Foundation</p>
+                            <p><strong>Account Number:</strong> <a href="#" class="account-copy" data-copy="1234">1234</a></p>
+                            <p><strong>Branch:</strong> Accra Main Branch</p>
+                            <p><strong>Swift Code:</strong> GCBA GHAC</p>
+                            <p><strong>Sort Code:</strong> 010123</p>
+                        </div>
+                        <div class="bank-actions">
+                            <button class="btn btn-secondary copy-btn" data-copy="1234">Copy Account</button>
+                        </div>
+                    </div>
+
+                   
+                </div>
+
+                <div class="donation-amounts">
+                  
+                    </div>
+                </div>
+
+                <div class="sponsor-message">
+                    <h3>Why Donate?</h3>
+                    <p>Every contribution, no matter how small, makes a massive difference in someone's life. Your generosity helps us provide life-saving treatments, medications, and financial support to those battling cardiovascular diseases.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h4>Nayas Foundation</h4>
+                <p>Healing Hearts, Restoring Hope</p>
+                <p>Dedicated to helping people with cardiovascular disorders.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-tab="home">Home</a></li>
+                    <li><a href="#projects" data-tab="projects">Projects</a></li>
+                    <li><a href="#signup" data-tab="signup">Apply</a></li>
+                    <li><a href="#sponsor" data-tab="sponsor">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📍 Accra, Ghana</p>
+                <p>📧 info@nayasfoundation.org</p>
+                <p>📞 +233 595320687</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nayas Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
